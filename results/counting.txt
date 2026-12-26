@@ -1,0 +1,6 @@
+863 pairs are shared by all models
+texts in which an arrow is found, of 520: from the models / from their additive versions
+  error estimated from the text (used in the paper)  T = 1: 230 / 0   T = 2: 444 / 3   T = 4: 465 / 2
+  exact error (first plan)                           T = 1: 264 / 10   T = 2: 445 / 3   T = 4: 464 / 2
+  error from the text, first 10,000 words dropped    T = 1: 229 / 0   T = 2: 444 / 3   T = 4: 464 / 2
+  exact error, first 10,000 words dropped            T = 1: 259 / 1   T = 2: 445 / 3   T = 4: 464 / 2

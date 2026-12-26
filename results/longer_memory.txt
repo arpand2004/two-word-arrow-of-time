@@ -1,0 +1,30 @@
+pairs with sigma > sigma_add in %, memory 4 to 8
+  Pythia 70M   with      96   94   93   94   98   without   99   99   99   99  100
+  Pythia 160M  with      69   61   53   53   57   without  100  100  100  100  100
+  Pythia 410M  with      87   89   84   91   87   without   89   92   98   98   98
+  Pythia 1B    with      92   94   97   94   94   without   99  100  100  100  100
+  Pythia 1.4B  with      93   92   93   94   97   without   97   97  100  100  100
+  Pythia 2.8B  with      97   89   82   72   72   without   93   98   98   99   99
+  Qwen3 0.6B   with      83   43   25   29   33   without   88   92   94   96   97
+  Qwen3 1.7B   with      82   65   57   52   56   without   89   98   99   99   99
+  Qwen3 4B     with      58   26   20   25   38   without   62   51   51   67   85
+  OLMo 2 1B    with      97   87   65   46   40   without   99   98   97   98   97
+  SmolLM3 3B   with      63   57   49   46   54   without   83   88   87   92   91
+  Mamba 130M   with      96   82   62   44   36   without  100   92   57   39   29
+  Mamba 1.4B   with      96   73   65   48   47   without   93   73   65   56   51
+
+all models, with start token
+  m = 4, 1212 pairs: sigma > sigma_add 85%   sigma_add >= sigma/10 36%   median sigma_add/sigma 0.025   largest sigma_add 0.0053
+  m = 5, 1212 pairs: sigma > sigma_add 72%   sigma_add >= sigma/10 51%   median sigma_add/sigma 0.11   largest sigma_add 0.057
+  m = 6, 1212 pairs: sigma > sigma_add 64%   sigma_add >= sigma/10 60%   median sigma_add/sigma 0.27   largest sigma_add 0.041
+  m = 7, 1212 pairs: sigma > sigma_add 60%   sigma_add >= sigma/10 63%   median sigma_add/sigma 0.42   largest sigma_add 0.079
+  m = 8, 1212 pairs: sigma > sigma_add 61%   sigma_add >= sigma/10 61%   median sigma_add/sigma 0.35   largest sigma_add 0.079
+
+all models, without start token
+  m = 4, 1212 pairs: sigma > sigma_add 91%   sigma_add >= sigma/10 24%   median sigma_add/sigma 0.0086   largest sigma_add 0.0039
+  m = 5, 1212 pairs: sigma > sigma_add 90%   sigma_add >= sigma/10 25%   median sigma_add/sigma 0.009   largest sigma_add 0.0074
+  m = 6, 1212 pairs: sigma > sigma_add 88%   sigma_add >= sigma/10 26%   median sigma_add/sigma 0.0086   largest sigma_add 0.0047
+  m = 7, 1212 pairs: sigma > sigma_add 88%   sigma_add >= sigma/10 25%   median sigma_add/sigma 0.0053   largest sigma_add 0.0057
+  m = 8, 1212 pairs: sigma > sigma_add 88%   sigma_add >= sigma/10 23%   median sigma_add/sigma 0.0033   largest sigma_add 0.0081
+
+the same answer to sigma > sigma_add with and without start token: 72%

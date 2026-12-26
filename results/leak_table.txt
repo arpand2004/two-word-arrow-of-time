@@ -1,0 +1,16 @@
+
+h = 0.5, law J^6
+  m = 4, 1000 profiles: median sigma/law 0.9983 at J = 0.01 and 0.960 at J = 0.058; median power 5.996; largest sigma 0.03
+  m = 5, 1000 profiles: median sigma/law 0.9977 at J = 0.01 and 0.957 at J = 0.058; median power 5.996; largest sigma 0.04
+  m = 6, 1000 profiles: median sigma/law 0.9983 at J = 0.01 and 0.939 at J = 0.058; median power 5.994; largest sigma 0.04
+  m = 7,  100 profiles: median sigma/law 0.9954 at J = 0.01 and 0.920 at J = 0.058; median power 5.992; largest sigma 0.15
+  m = 8,  100 profiles: median sigma/law 1.0008 at J = 0.01 and 0.946 at J = 0.058; median power 5.995; largest sigma 0.03
+
+h = 0.0, law J^8
+  m = 4: largest sigma 5e-68
+  m = 5, 1000 profiles: median sigma/law 0.9983 at J = 0.01 and 0.939 at J = 0.058; median power 7.995; largest sigma 0.02
+  m = 6, 1000 profiles: median sigma/law 0.9976 at J = 0.01 and 0.918 at J = 0.058; median power 7.993; largest sigma 0.03
+  m = 7,  100 profiles: median sigma/law 0.9985 at J = 0.01 and 0.912 at J = 0.058; median power 7.993; largest sigma 0.18
+  m = 8,  100 profiles: median sigma/law 0.9976 at J = 0.01 and 0.892 at J = 0.058; median power 7.990; largest sigma 0.03
+
+108 values again with 90 digits: largest relative difference 8e-17; m = 4, h = 0: sigma below 6e-92

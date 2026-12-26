@@ -1,0 +1,9 @@
+median |change of Phi| and share of pairs with another sign, with / without start token
+16-bit numbers  Qwen3 0.6B   0.014 / 0.013   0.1% / 0.3%
+16-bit numbers  Qwen3 1.7B   0.019 / 0.015   0.6% / 0.0%
+16-bit numbers  Pythia 1.4B  0.080 / 0.066   2.4% / 0.7%
+4-bit weights   Qwen3 1.7B   1.634 / 1.459   18.9% / 16.7%
+4-bit weights   Pythia 1.4B  0.962 / 1.033   18.4% / 20.3%
+line break      Qwen3 1.7B   3.056   42.0%
+line break      Pythia 1.4B  1.612   26.0%
+chat model      Qwen3 1.7B   3.864 / 1.786   45.6% / 23.0%

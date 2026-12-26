@@ -1,0 +1,6 @@
+generators of each kind: 1000000
+any generator: largest relative difference between sigma and Phi D: 7.7e-09, smallest sigma: 2.1e-14
+additive:      largest sigma: 1.5e-31
+words alike:   largest sigma: 1.3e-31
+set aside and repeated with 60 digits: any generator 5, additive 0, words alike 0
+violations with 60 digits: 0

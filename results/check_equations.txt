@@ -1,0 +1,23 @@
+Eq. (5)   current equal on all four links; no asymmetry elsewhere        7e-17
+Eq. (6)   blocks of three are symmetric                                  1e-16
+Eq. (9)   sigma = Phi D, relative difference                             7e-12
+Sec. 3.2  one turn of the loop AABBAB produces Phi, AABABB minus Phi     4e-15
+Sec. 3.3  temperature: Phi(T) = Phi/T                                    4e-15
+Eq. (10)  Phi = 4 (beta_xz - beta_xy)                                    2e-15
+Sec. 3.3  exchanging the names A and B: Phi, D change sign, sigma does not 8e-15
+Sec. 3.3  memory two: sigma                                              4e-32
+Eq. (13)  sigma from the normalization V, memory 1 to 6                  2e-16
+Sec. 4    memory four without preference: sigma                          4e-32
+Sec. 4    memory four with a_2 = a_3: sigma                              7e-32
+Sec. 4    mirror-symmetric profile, memory 4 to 7: sigma                 6e-32
+
+Leak laws: exact sigma (90 digits) divided by the law, at J = 0.0001
+  m = 4, h = 0.5: 1.0002763
+  m = 5, h = 0.5: 1.0000061
+  m = 5, h = 0.0: 0.99996738
+  m = 6, h = 0.5: 0.99983501
+  m = 6, h = 0.0: 0.99999194
+
+Appendix C: generators that add probabilities
+  P(A) = 0.3 + 0.1 s_x + 0.15 s_y + 0.02 s_z  Phi = 0.76
+  P(A) = 1/2 + (s_x + s_z)/8                  Phi = 0.00

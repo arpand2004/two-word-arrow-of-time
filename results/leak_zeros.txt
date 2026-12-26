@@ -1,0 +1,7 @@
+m = 5, h = 0.5:  290 profiles, largest sigma 4e-32
+m = 5, h = 0.0:  915 profiles, largest sigma 3e-32
+m = 6, h = 0.5:  130 profiles, largest sigma 3e-32
+m = 6, h = 0.0:  554 profiles, largest sigma 3e-32
+m = 7, h = 0.5:  222 profiles, largest sigma 3e-32
+m = 7, h = 0.0:  349 profiles, largest sigma 3e-32
+total: 2460 profiles, sigma above 1e-20 in 0
